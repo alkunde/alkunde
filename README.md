@@ -18,9 +18,10 @@ Here are some ideas to get you started:
 **Senior Mobile Engineer | Android (Kotlin) & React Native**  
 📍 Winter Garden, FL • Open to Remote (U.S.) • Authorized to work in the U.S.
 
-🔗 **Portfolio:** https://linktr.ee/gracetech_solutions  
-💼 **LinkedIn:** https://www.linkedin.com/in/andre-kunde/  
-🧑‍💻 **GitHub:** https://github.com/alkunde  
+🔗 **Portfolio:** https://linktr.ee/gracetech_solutions
+💼 **LinkedIn:** https://www.linkedin.com/in/andre-kunde
+🌎 **Website:** https://gracetechdigitalsolutions.com
+🧑‍💻 **GitHub:** https://github.com/alkunde
 
 ---
 
